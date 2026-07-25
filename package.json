@@ -43,7 +43,7 @@
     "electron-vite": "^5.0.0",
     "patch-package": "^8.0.1",
     "png-to-ico": "^3.0.1",
-    "sharp": "^0.34.5",
+    "sharp": "^0.35.0",
     "tailwindcss": "^4.3.0",
     "typescript": "^6.0.3",
     "vite-plugin-monaco-editor": "^1.1.0",
